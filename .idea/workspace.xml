@@ -5,11 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0a2b2125-937d-4bb6-b7e2-3343f11055b2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/shift/Shift.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/shift/ShiftTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/utils/AppConstants.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/task/Task.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/task/TaskTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/shift/Shift.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/shift/Shift.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/shift/ShiftTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/shift/ShiftTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,13 +19,18 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
-        <option value="Class" />
         <option value="JUnit5 Test Class" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="JavaAutoRunManager">
+    <enabled-run-configurations>
+      <run-configuration type="JUnit" name="ShiftTest.calculates_flatRate" />
+    </enabled-run-configurations>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6
@@ -40,6 +44,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "JUnit.ShiftTest.calculates_flatRate.executor": "Run",
     "JUnit.ShiftTest.executor": "Run",
     "JUnit.TaskTest.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -95,6 +100,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ShiftTest.calculates_flatRate" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-tdd-learning" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="shift.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="shift" />
+      <option name="MAIN_CLASS_NAME" value="shift.ShiftTest" />
+      <option name="METHOD_NAME" value="calculates_flatRate" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TaskTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-tdd-learning" />
       <extension name="coverage">
@@ -113,6 +134,7 @@
     <recent_temporary>
       <list>
         <item itemvalue="JUnit.ShiftTest" />
+        <item itemvalue="JUnit.ShiftTest.calculates_flatRate" />
         <item itemvalue="Application.Main" />
         <item itemvalue="JUnit.TaskTest" />
       </list>
